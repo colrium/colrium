@@ -2,7 +2,7 @@
 <h3 align="left">I do SW/SR/Platform Engineering things</h3>
 
 <p>
-  I'm currently in Nairobi, Kenya 🇰🇪 (GMT+3). I like performance and love communication. 
+  I'm currently in Nairobi, Kenya 🇰🇪 (GMT+3). 
   On this page, you'll find some of my personal projects. While most of my recent work is private, I hope you enjoy exploring what I've shared!
 </p>
 
