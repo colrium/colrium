@@ -1,97 +1,71 @@
-<h1 align="left" id="macropower-title">👋 Hello there! I'm Mutugi Riungu</h1>
-<h3 align="left">I do SW/SR/Platform Engineering things</h3>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mutugi%20Riungu&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Senior%20Full%20Stack%20Engineer&descAlignY=58" width="100%" alt="Mutugi Riungu, Senior Full Stack Engineer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Web%2C+mobile+and+platform+engineering;TypeScript%2C+React%2C+Next.js%2C+Node.js;Shipping+with+AI+assisted+workflows;9%2B+years+of+building+things" alt="Typing intro" />
 
 <p>
-  I'm currently in Nairobi, Kenya 🇰🇪 (GMT+3). 
-  On this page, you'll find some of my personal projects. While most of my recent work is private, I hope you enjoy exploring what I've shared!
+  <a href="https://mutugi.pro"><img src="https://img.shields.io/badge/Portfolio-mutugi.pro-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/mutugiriungu"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/mutugiriungu"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
-<h3>Languages</h3>
+</div>
 
-<!-- ### Programming Languages -->
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=F7DF1C&color=FFCE5A)
-![Typescript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/-Kotlin-F7DF1C?style=flat-square&logo=Kotlin&logoColor=FFFFFF&labelColor=FE24462&color=E24462)
-![Swift](https://img.shields.io/badge/-Swift-f05138?style=flat-square&logo=swift&logoColor=ffffff)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=ffffff)
-![JAVA](https://img.shields.io/badge/-JAVA-007396?style=flat-square&logo=openjdk&logoColor=ffffff)
-<!-- ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=ffffff) -->
+## 👋 About me
 
-<h3>Favourite Tech</h3>
-<!-- ### Operating Systems -->
-Tools, stack, and other things that I like to work with.
+```ts
+const mutugi = {
+  location: "Nairobi, Kenya 🇰🇪 (GMT+3)",
+  experience: "9+ years",
+  focus: ["Full stack", "Mobile", "Platform engineering"],
+  alsoDoes: ["Freelance and contract work", "AI automation"],
+};
+```
 
-<!-- [![OS](https://img.shields.io/badge/OS-Debian-informational?style=flat-square&logo=debian&logoColor=white)](https://en.wikipedia.org/wiki/Debian)
-[![OS](https://img.shields.io/badge/OS-Linux-informational?style=flat-square&logo=linux&logoColor=white)](https://en.wikipedia.org/wiki/Linux)
-[![OS](https://img.shields.io/badge/OS-Windows-informational?style=flat-square&logo=windows&logoColor=white)](https://en.wikipedia.org/wiki/Microsoft_Windows)
-[![OS](https://img.shields.io/badge/OS-macOS-informational?style=flat-square&logo=apple&logoColor=white)](https://en.wikipedia.org/wiki/MacOS) -->
+- 🔭 Building **GM Ledger**, an open source personalized chess analysis and coaching platform
+- ⚙️ CI/CD, Docker and cloud infrastructure for client and private projects
+- 🔒 Most recent work is private, so the graph only tells part of the story
 
+## 🧰 Toolbox
 
-<!-- ### Databases -->
-![MongoDB](https://img.shields.io/badge/-MongoDB-589636?style=flat-square&logo=mongodb&logoColor=ffffff)
-![Redis](https://img.shields.io/badge/-Redis-c93131?style=flat-square&logo=redis&logoColor=ffffff)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=ffffff)
-![MySQL](https://img.shields.io/badge/-MySQL-00758f?style=flat-square&logo=mysql&logoColor=ffffff)
+**Languages**
 
-<!-- ### Operating Systems -->
-![Node.js](https://img.shields.io/badge/-Node.js-43853D?style=flat-square&logo=node.js&logoColor=ffffff)
-<!-- ### Backend Frameworks -->
-![Express.js](https://img.shields.io/badge/-Express.js-282C34?style=flat-square&logo=express)
-![Nest.js](https://img.shields.io/badge/-Nest.js-EA2845?style=flat-square&logo=nestjs)
-![Laravel](https://img.shields.io/badge/-Laravel-f55247?style=flat-square&logo=laravel&logoColor=ffffff)
-![Codeigniter](https://img.shields.io/badge/-Codeigniter-dd4814?style=flat-square&logo=codeigniter&logoColor=ffffff)
-<!-- ### Frontend Frameworks and Libraries -->
-![React.js](https://img.shields.io/badge/-React.js-282C34?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-1a202c?style=flat-square&logo=tailwind-css)
-<!-- ### Mobile Development -->
-![React Native](https://img.shields.io/badge/-React%20Native-2c3e50?style=flat-square&logo=react)
-![Jetpack](https://img.shields.io/badge/-Jetpack-2c3e50?style=flat-square&logo=android)
-<!-- ### Build Tools and Bundlers -->
-![Webpack](https://img.shields.io/badge/-Webpack-2C3A42?style=flat-square&logo=webpack)
-![Rollup](https://img.shields.io/badge/-Rollup-EC4A3F?style=flat-square&logo=rollupdotjs&logoColor=ffffff)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=ffffff)
-![Gradle](https://img.shields.io/badge/-Gradle-02303A?style=flat-square&logo=gradle)
-<!-- ### Code Quality Tools -->
-![ESlint](https://img.shields.io/badge/-ESLint-4B32C3?style=flat-square&logo=eslint)
-![Prettier](https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=ffffff)
-<!-- ### Version Control -->
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=ffffff)
-<!-- ### Deployment Platforms -->
-![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=ffffff)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=ffffff)
-![Heroku](https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku&logoColor=ffffff)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=ffffff)
+<img src="https://skillicons.dev/icons?i=ts,js,python,java,kotlin,swift" alt="TypeScript, JavaScript, Python, Java, Kotlin, Swift" />
 
-<!-- ### Editor / IDEs -->
-<!-- [![Editor](https://img.shields.io/badge/Editor-VSCode-blue?style=flat-square&logo=visual-studio-code&logoColor=blue)](https://code.visualstudio.com/)
-![IDE](https://img.shields.io/badge/IDE-Android%20Studio-000000?style=flat-square&logo=android-studio&logoColor=3DDC84&labelColor=gray)
-![IDE](https://img.shields.io/badge/IDE-Xcode-1575F9?style=flat-square&logo=xcode&logoColor=1575F9&labelColor=gray) -->
+**Frontend and mobile**
 
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,androidstudio" alt="React, Next.js, Tailwind CSS, Android Studio" />
 
-<!-- <h3>Stats</h3>
+![React Native](https://img.shields.io/badge/React%20Native-2c3e50?style=flat-square&logo=react)
+![Jetpack](https://img.shields.io/badge/Jetpack-2c3e50?style=flat-square&logo=android)
 
-<div align="center" >
-<a  href="https://github.com/colrium">
+**Backend and data**
 
-<img src="https://raw.githubusercontent.com/colrium/github-profile-summary-cards/master/profile-summary-card-output/react/3-stats.svg" width="32.5%">
-<img src="https://raw.githubusercontent.com/colrium/github-profile-summary-cards/master/profile-summary-card-output/react/1-repos-per-language.svg" width="32.5%">
-<img src="https://raw.githubusercontent.com/colrium/github-profile-summary-cards/master/profile-summary-card-output/react/2-most-commit-language.svg" width="32.5%">
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,laravel,postgres,mongodb,mysql,redis" alt="Node.js, NestJS, Express, Spring, Laravel, PostgreSQL, MongoDB, MySQL, Redis" />
 
-</a>
-</div> -->
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-dd4814?style=flat-square&logo=codeigniter&logoColor=white)
 
-<h3>Connect with me</h3>
+**DevOps and cloud**
 
-<p>
-  <a href="https://twitter.com/mutugiriungu" target="_blank">
-    <img
-      src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"
-      alt="Twitter" />
-  </a>
-  <a href="https://linkedin.com/in/mutugiriungu" target="_blank">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn" />
-  </a>
-</p>
+<img src="https://skillicons.dev/icons?i=docker,githubactions,aws,azure,vercel,netlify,heroku,linux,git" alt="Docker, GitHub Actions, AWS, Azure, Vercel, Netlify, Heroku, Linux, Git" />
+
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
+
+**Build tools and quality**
+
+<img src="https://skillicons.dev/icons?i=vite,webpack,rollupjs,gradle" alt="Vite, Webpack, Rollup, Gradle" />
+
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint)
+![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white)
+
+## 📊 GitHub activity
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=colrium&theme=tokyonight" width="100%" alt="Profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=colrium&theme=tokyonight" width="49%" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=colrium&theme=tokyonight" width="49%" alt="Most committed language" />
+  <img src="https://streak-stats.demolab.com?user=colrium&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
